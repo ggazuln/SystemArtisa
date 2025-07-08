@@ -1,0 +1,122 @@
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\bin\Debug\Datos.dll
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\bin\Debug\Entidades.dll
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\bin\Debug\Datos.pdb
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\bin\Debug\Entidades.pdb
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\obj\Debug\Negocio.csprojResolveAssemblyReference.cache
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Proyectos\Host Artisa\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\bin\Debug\Datos.dll
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\bin\Debug\Entidades.dll
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\bin\Debug\Datos.pdb
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\bin\Debug\Entidades.pdb
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\obj\Debug\Negocio.csprojAssemblyReference.cache
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Users\jesusbelmar\Desktop\BitBucket\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Debug\Datos.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Debug\Entidades.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Debug\Datos.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Debug\Entidades.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\obj\Debug\Negocio.csprojResolveAssemblyReference.cache
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Debug\Datos.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Debug\Entidades.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Debug\Datos.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Debug\Entidades.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Debug\Negocio.csprojAssemblyReference.cache
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Debug\Datos.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Debug\Entidades.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Debug\Datos.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Debug\Entidades.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Debug\Negocio.csprojAssemblyReference.cache
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Proyecto\artisa\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Proyecto\artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Proyecto\artisa\NegocioBO\bin\Debug\Datos.dll
+C:\Proyecto\artisa\NegocioBO\bin\Debug\Entidades.dll
+C:\Proyecto\artisa\NegocioBO\bin\Debug\Datos.pdb
+C:\Proyecto\artisa\NegocioBO\bin\Debug\Entidades.pdb
+C:\Proyecto\artisa\NegocioBO\obj\Debug\Negocio.csprojAssemblyReference.cache
+C:\Proyecto\artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Proyecto\artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\Proyecto\artisa\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Proyecto\artisa\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Debug\Datos.dll
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Debug\Entidades.dll
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Debug\Datos.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Debug\Entidades.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Debug\Negocio.csprojAssemblyReference.cache
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Debug\NegocioBO.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Debug\Datos.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Debug\Entidades.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Debug\Datos.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Debug\Entidades.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Debug\Negocio.csprojAssemblyReference.cache
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Debug\NegocioBO.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Debug\NegocioBO.pdb
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\bin\Debug\NegocioBO.dll
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\bin\Debug\Datos.dll
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\bin\Debug\Entidades.dll
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\bin\Debug\Datos.pdb
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\bin\Debug\Entidades.pdb
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\obj\Debug\Negocio.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\obj\Debug\NegocioBO.dll
+\\Mac\Home\Documents\Proyectos\artisa\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Debug\Datos.dll
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Debug\Entidades.dll
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Debug\Datos.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Debug\Entidades.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Debug\NegocioBO.pdb
+C:\Artisa\NegocioBO\bin\Debug\NegocioBO.dll
+C:\Artisa\NegocioBO\bin\Debug\NegocioBO.pdb
+C:\Artisa\NegocioBO\bin\Debug\Datos.dll
+C:\Artisa\NegocioBO\bin\Debug\Entidades.dll
+C:\Artisa\NegocioBO\bin\Debug\Spire.Common.dll
+C:\Artisa\NegocioBO\bin\Debug\Spire.License.dll
+C:\Artisa\NegocioBO\bin\Debug\Spire.Pdf.dll
+C:\Artisa\NegocioBO\bin\Debug\Spire.XLS.dll
+C:\Artisa\NegocioBO\bin\Debug\Microsoft.mshtml.dll
+C:\Artisa\NegocioBO\bin\Debug\Datos.pdb
+C:\Artisa\NegocioBO\bin\Debug\Entidades.pdb
+C:\Artisa\NegocioBO\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Artisa\NegocioBO\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Artisa\NegocioBO\obj\Debug\Negocio.csproj.CopyComplete
+C:\Artisa\NegocioBO\obj\Debug\NegocioBO.dll
+C:\Artisa\NegocioBO\obj\Debug\NegocioBO.pdb

@@ -1,0 +1,75 @@
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\bin\Release\Datos.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\bin\Release\Datos.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\bin\Release\Entidades.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\bin\Release\Entidades.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\obj\Release\Datos.csprojResolveAssemblyReference.cache
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\obj\Release\Datos.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\Datos\obj\Release\Datos.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\bin\Release\Datos.dll
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\bin\Release\Datos.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\bin\Release\Entidades.dll
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\bin\Release\Entidades.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\obj\Release\Datos.csprojAssemblyReference.cache
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\obj\Release\Datos.dll
+C:\proyectos\sistema-transporte\sistema-transporte\Datos\obj\Release\Datos.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\bin\Release\Datos.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\bin\Release\Datos.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\bin\Release\Entidades.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\bin\Release\Entidades.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\obj\Release\Datos.csprojAssemblyReference.cache
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\obj\Release\Datos.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\Datos\obj\Release\Datos.pdb
+C:\Proyecto\artisa\Datos\bin\Release\Datos.dll
+C:\Proyecto\artisa\Datos\bin\Release\Datos.pdb
+C:\Proyecto\artisa\Datos\bin\Release\Entidades.dll
+C:\Proyecto\artisa\Datos\bin\Release\Entidades.pdb
+C:\Proyecto\artisa\Datos\obj\Release\Datos.csprojAssemblyReference.cache
+C:\Proyecto\artisa\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\Proyecto\artisa\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\Proyecto\artisa\Datos\obj\Release\Datos.dll
+C:\Proyecto\artisa\Datos\obj\Release\Datos.pdb
+C:\Proyecto Artisa\artisa\Datos\bin\Release\Datos.dll
+C:\Proyecto Artisa\artisa\Datos\bin\Release\Datos.pdb
+C:\Proyecto Artisa\artisa\Datos\bin\Release\Entidades.dll
+C:\Proyecto Artisa\artisa\Datos\bin\Release\Entidades.pdb
+C:\Proyecto Artisa\artisa\Datos\obj\Release\Datos.csprojAssemblyReference.cache
+C:\Proyecto Artisa\artisa\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\Proyecto Artisa\artisa\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\Proyecto Artisa\artisa\Datos\obj\Release\Datos.dll
+C:\Proyecto Artisa\artisa\Datos\obj\Release\Datos.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\bin\Release\Datos.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\bin\Release\Datos.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\bin\Release\Entidades.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\bin\Release\Entidades.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\obj\Release\Datos.csprojAssemblyReference.cache
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\obj\Release\Datos.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\Datos\obj\Release\Datos.pdb
+C:\Gabriel Personal\Artisa\Datos\bin\Release\Datos.dll
+C:\Gabriel Personal\Artisa\Datos\bin\Release\Datos.pdb
+C:\Gabriel Personal\Artisa\Datos\bin\Release\Entidades.dll
+C:\Gabriel Personal\Artisa\Datos\bin\Release\Entidades.pdb
+C:\Gabriel Personal\Artisa\Datos\obj\Release\Datos.csproj.AssemblyReference.cache
+C:\Gabriel Personal\Artisa\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\Gabriel Personal\Artisa\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\Gabriel Personal\Artisa\Datos\obj\Release\Datos.dll
+C:\Gabriel Personal\Artisa\Datos\obj\Release\Datos.pdb
+C:\Artisa\Datos\bin\Release\Datos.dll
+C:\Artisa\Datos\bin\Release\Datos.pdb
+C:\Artisa\Datos\bin\Release\Entidades.dll
+C:\Artisa\Datos\bin\Release\Entidades.pdb
+C:\Artisa\Datos\obj\Release\Datos.csproj.AssemblyReference.cache
+C:\Artisa\Datos\obj\Release\Datos.csproj.CoreCompileInputs.cache
+C:\Artisa\Datos\obj\Release\Datos.csproj.CopyComplete
+C:\Artisa\Datos\obj\Release\Datos.dll
+C:\Artisa\Datos\obj\Release\Datos.pdb
+C:\Artisa\Datos\bin\Release\Spire.Common.dll
+C:\Artisa\Datos\bin\Release\Spire.License.dll
+C:\Artisa\Datos\bin\Release\Spire.Pdf.dll
+C:\Artisa\Datos\bin\Release\Spire.XLS.dll
+C:\Artisa\Datos\bin\Release\Microsoft.mshtml.dll

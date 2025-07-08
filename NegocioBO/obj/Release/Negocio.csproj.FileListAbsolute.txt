@@ -1,0 +1,91 @@
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Release\NegocioBO.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Release\NegocioBO.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Release\Datos.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Release\Entidades.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Release\Datos.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\bin\Release\Entidades.pdb
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\obj\Release\Negocio.csprojResolveAssemblyReference.cache
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\obj\Release\NegocioBO.dll
+C:\Proyectos\GIT Artisa\sistema-transporte\NegocioBO\obj\Release\NegocioBO.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Release\NegocioBO.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Release\NegocioBO.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Release\Datos.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Release\Entidades.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Release\Datos.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\bin\Release\Entidades.pdb
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Release\Negocio.csprojAssemblyReference.cache
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Release\NegocioBO.dll
+C:\proyectos\sistema-transporte\sistema-transporte\NegocioBO\obj\Release\NegocioBO.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Release\NegocioBO.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Release\NegocioBO.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Release\Datos.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Release\Entidades.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Release\Datos.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\bin\Release\Entidades.pdb
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Release\Negocio.csprojAssemblyReference.cache
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Release\NegocioBO.dll
+C:\Users\ggazul\source\repos\ggazul\Artisa\NegocioBO\obj\Release\NegocioBO.pdb
+C:\Proyecto\artisa\NegocioBO\bin\Release\NegocioBO.dll
+C:\Proyecto\artisa\NegocioBO\bin\Release\NegocioBO.pdb
+C:\Proyecto\artisa\NegocioBO\bin\Release\Datos.dll
+C:\Proyecto\artisa\NegocioBO\bin\Release\Entidades.dll
+C:\Proyecto\artisa\NegocioBO\bin\Release\Datos.pdb
+C:\Proyecto\artisa\NegocioBO\bin\Release\Entidades.pdb
+C:\Proyecto\artisa\NegocioBO\obj\Release\Negocio.csprojAssemblyReference.cache
+C:\Proyecto\artisa\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Proyecto\artisa\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\Proyecto\artisa\NegocioBO\obj\Release\NegocioBO.dll
+C:\Proyecto\artisa\NegocioBO\obj\Release\NegocioBO.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Release\NegocioBO.dll
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Release\NegocioBO.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Release\Datos.dll
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Release\Entidades.dll
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Release\Datos.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\bin\Release\Entidades.pdb
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Release\Negocio.csprojAssemblyReference.cache
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Release\NegocioBO.dll
+C:\Proyecto Artisa\artisa\NegocioBO\obj\Release\NegocioBO.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Release\NegocioBO.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Release\NegocioBO.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Release\Datos.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Release\Entidades.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Release\Datos.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\bin\Release\Entidades.pdb
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Release\Negocio.csprojAssemblyReference.cache
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Release\NegocioBO.dll
+C:\proyectos\sistema-transporte\Artisa\artisa\NegocioBO\obj\Release\NegocioBO.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Release\NegocioBO.dll
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Release\NegocioBO.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Release\Datos.dll
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Release\Entidades.dll
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Release\Datos.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\bin\Release\Entidades.pdb
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Release\NegocioBO.dll
+C:\Gabriel Personal\Artisa\NegocioBO\obj\Release\NegocioBO.pdb
+C:\Artisa\NegocioBO\bin\Release\NegocioBO.dll
+C:\Artisa\NegocioBO\bin\Release\NegocioBO.pdb
+C:\Artisa\NegocioBO\bin\Release\Datos.dll
+C:\Artisa\NegocioBO\bin\Release\Entidades.dll
+C:\Artisa\NegocioBO\bin\Release\Datos.pdb
+C:\Artisa\NegocioBO\bin\Release\Entidades.pdb
+C:\Artisa\NegocioBO\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Artisa\NegocioBO\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Artisa\NegocioBO\obj\Release\Negocio.csproj.CopyComplete
+C:\Artisa\NegocioBO\obj\Release\NegocioBO.dll
+C:\Artisa\NegocioBO\obj\Release\NegocioBO.pdb
+C:\Artisa\NegocioBO\bin\Release\Spire.Common.dll
+C:\Artisa\NegocioBO\bin\Release\Spire.License.dll
+C:\Artisa\NegocioBO\bin\Release\Spire.Pdf.dll
+C:\Artisa\NegocioBO\bin\Release\Spire.XLS.dll
+C:\Artisa\NegocioBO\bin\Release\Microsoft.mshtml.dll

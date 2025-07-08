@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D308ECCE-AB2C-44CB-BE7B-66103DAE7CD8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>NegocioBO</RootNamespace>
+    <AssemblyName>NegocioBO</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Spire.Common, Version=1.2.129.55040, Culture=neutral, PublicKeyToken=663f351905198cb3, processorArchitecture=MSIL">
+      <HintPath>..\SistemaBodega\packages\ClosedXML_Excel.1.0.0\lib\Spire.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.License, Version=1.3.2.40, Culture=neutral, PublicKeyToken=b1144360237c8b3f, processorArchitecture=MSIL">
+      <HintPath>..\SistemaBodega\packages\ClosedXML_Excel.1.0.0\lib\Spire.License.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.Pdf, Version=3.0.40.55040, Culture=neutral, PublicKeyToken=663f351905198cb3, processorArchitecture=MSIL">
+      <HintPath>..\SistemaBodega\packages\ClosedXML_Excel.1.0.0\lib\Spire.Pdf.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.XLS, Version=7.4.12.55040, Culture=neutral, PublicKeyToken=663f351905198cb3, processorArchitecture=MSIL">
+      <HintPath>..\SistemaBodega\packages\ClosedXML_Excel.1.0.0\lib\Spire.XLS.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Bodega\bod_DetalleOrdenMovBO.cs" />
+    <Compile Include="Bodega\bod_detalleOrdenCompraBO.cs" />
+    <Compile Include="Bodega\bod_detalleSolicitudBO.cs" />
+    <Compile Include="Bodega\bod_AjusteIngresoBO.cs" />
+    <Compile Include="Bodega\bod_ServiciosBO.cs" />
+    <Compile Include="Bodega\bod_OrdenMovBO.cs" />
+    <Compile Include="Bodega\bod_ingresoDetalleBO.cs" />
+    <Compile Include="Bodega\bod_salidaDetalleBO.cs" />
+    <Compile Include="Bodega\bod_salidaBO.cs" />
+    <Compile Include="BUS\AsignarAsientoBO.cs" />
+    <Compile Include="Factura\fac_VentasBO.cs" />
+    <Compile Include="GlobalSuppressions.cs" />
+    <Compile Include="Mantenedores\mant_prod_addblueBO.cs" />
+    <Compile Include="Mantenedores\mant_prod_petroleoBO.cs" />
+    <Compile Include="Mantenedores\pro_mant_productosBO.cs" />
+    <Compile Include="Produccion\prod_combustibleBO.cs" />
+    <Compile Include="Produccion\prod_det_gastosBO.cs" />
+    <Compile Include="Produccion\prod_pagosBO.cs" />
+    <Compile Include="Produccion\prod_pagos_detalleBO.cs" />
+    <Compile Include="Produccion\prod_prod_ordenBO.cs" />
+    <Compile Include="Produccion\prod_det_trabajoBO.cs" />
+    <Compile Include="Produccion\prod_rendiciones_anticiposBO.cs" />
+    <Compile Include="Reporte\ReportesBO.cs" />
+    <Compile Include="Bodega\bod_ordenCompraBO.cs" />
+    <Compile Include="Bodega\bod_IngresoBO.cs" />
+    <Compile Include="Bodega\bod_tipoDocumentoBO.cs" />
+    <Compile Include="Bodega\bod_SolicitudCompraBO.cs" />
+    <Compile Include="usuarioBO.cs" />
+    <Compile Include="Mantenedores\mant_prod_proveedorBO.cs" />
+    <Compile Include="Mantenedores\mant_prod_productoBO.cs" />
+    <Compile Include="Mantenedores\mant_prod_centroCostoBO.cs" />
+    <Compile Include="Mantenedores\prod_clientesBO.cs" />
+    <Compile Include="Mantenedores\mant_prod_rutasBO.cs" />
+    <Compile Include="Mantenedores\mant_prod_personalBO.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Taller\tall_checklistBO.cs" />
+    <Compile Include="Taller\tall_DetObsConductorBO.cs" />
+    <Compile Include="Taller\tall_ObsConductorBO.cs" />
+    <Compile Include="Taller\tall_OrdenTrabajoBO.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Datos\Datos.csproj">
+      <Project>{2487134b-7ed5-407b-8983-563aa981593c}</Project>
+      <Name>Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SistemaBodega\Entidades\Entidades.csproj">
+      <Project>{5e6e8f77-4ad1-40d6-9d5b-13077ba44b26}</Project>
+      <Name>Entidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
